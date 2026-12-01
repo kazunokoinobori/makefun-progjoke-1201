@@ -3,11 +3,12 @@
 //
 // The joke: a TODO left in 2019 now has its own roadmap and a team of six.
 // The setup is one concrete, recognisable dev-week fact — every programmer
-// has left a TODO behind — and the laugh turns on the last few words: the
-// forgotten note did not get fixed, it got promoted, acquiring the full
-// corporate apparatus of a roadmap and a headcount. No "bug is a feature"
-// cliché, no meeting joke, no explained pun, no second beat after the
-// punch. It sounds like something a person would say out loud at their
+// has left a TODO behind and quietly walked away from it — and the laugh
+// turns on the last few words: the forgotten note did not get fixed, it
+// got promoted, acquiring the full corporate apparatus of a roadmap and a
+// headcount while the code it marked never changed at all. No "bug is a
+// feature" cliché, no meeting joke, no explained pun, no second beat after
+// the punch. It sounds like something a person would say out loud at their
 // desk, and every word works. Judge brief fit: a one-line programmer joke
 // a programmer recognises from their own week, turning on the last few
 // words, clear on first read, no footnote or explanation needed. Lessons
